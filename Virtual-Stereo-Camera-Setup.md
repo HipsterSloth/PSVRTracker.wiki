@@ -1,4 +1,4 @@
-## Virtual Camera Configuration using 2 ps3eye cameras
+## Virtual Camera Configuration Using Two PS3Eye Cameras
 **NOTE:** This process is only if you want to test using fake stereo cameras
 1. Plug in 2 ps3 eye cameras and set side by side
 2. Follow ps3eye software setup: https://github.com/cboulay/PSMoveService/wiki/PSEye-Software-Setup-%28Windows%29
