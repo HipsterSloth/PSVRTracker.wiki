@@ -6,7 +6,7 @@ This page will explain how to build the project from source on either Win10 or O
 
 `git clone --recursive https://github.com/HipsterSloth/PSVRTracker.git`
 
-`cd v`
+`cd PSVRTracker`
 
 # Prerequisites and Build
 
