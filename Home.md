@@ -22,4 +22,5 @@ The following sections outline how to setup the PSVRTracker for use on Win10.
 
 # Programmer Notes
 [[PSVRTracker Library Overview]]
+
 [[Challenges Remaining]]
